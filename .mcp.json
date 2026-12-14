@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "weather": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["./build/index.js"],
+      "capabilities": {
+        "logging": ""
+      }
+    }
+  }
+}
